@@ -1,29 +1,18 @@
-# Hola, soy Sabrina 👋
+# ¡Hola! Soy Sabrina 👋
 
-💻 Estudiante de Tecnicatura Universitaria en Programación Full Stack.
+Soy estudiante de Programación Full Stack 💻. Actualmente estoy aprendiendo y poniendo en práctica distintas tecnologías a través de proyectos.
 
-📚 Actualmente estudiando y practicando:
+### Tecnologías
+- JavaScript
+- TypeScript
+- HTML y CSS
+- React
+- Node.js y Express
+- PostgreSQL
+- Git y GitHub
 
-* HTML
-* JavaScript
-* Node.js
-* PostgreSQL
-* Git
-* GitHub
+### Algunos de mis proyectos 
+- 🤖 Bot desarrollado con Node.js, Express y TypeScript.
+- 🛒 Sistema de gestión de ventas.
 
-🚀 Interesada en el desarrollo web y en continuar aprendiendo nuevas tecnologías.
-
-## 📂 Proyectos
-
-### 🛒 Sistema de Gestión de Ventas
-
-Aplicación desarrollada en Node.js para gestionar ventas y compras, utilizando arquitectura en capas y control de versiones con Git y GitHub.
-
-## 📫 Contacto
-
-🔗 Correo electronico: sabryneyra2008@gmail.com
-
-🔗 LinkedIn: https://www.linkedin.com/in/sabrina-neyra/
-
-🐙 GitHub Page: https://sabry-neyra.github.io/
-
+Siempre tratando de aprender algo nuevo y seguir mejorando en programación 🚀
