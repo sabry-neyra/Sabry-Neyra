@@ -1,8 +1,6 @@
 # Hola, soy Sabrina 👋
 
-💻 Estudiante de Programación Full Stack | Desarrollo Web | En constante aprendizaje 🚀
-
-🎓 Estudiante de Tecnicatura Universitaria en Programación Full Stack.
+💻 Estudiante de Tecnicatura Universitaria en Programación Full Stack.
 
 📚 Actualmente estudiando y practicando:
 
@@ -14,15 +12,6 @@
 * GitHub
 
 🚀 Interesada en el desarrollo web y en continuar aprendiendo nuevas tecnologías.
-
-## 🛠️ Tecnologías
-
-* HTML
-* JavaScript
-* Node.js
-* PostgreSQL
-* Git
-* GitHub
 
 ## 📂 Proyectos
 
